@@ -1,25 +1,36 @@
 {
   "expo": {
-    "name": "sweetsync-mobile",
-    "slug": "sweetsync-mobile",
+    "name": "Sweet Brew",
+    "slug": "sweetsync",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.sweetsync.sweetsync"
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#3d2717"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.sweetsync.sweetsync"
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "78b96920-d4ad-45b8-a783-becb5dcc23b5"
+      }
+    },
+    "owner": "sweetsync",
+    "plugins": [
+      "expo-image",
+      ["expo-build-properties", { "android": { "enableMinifyInReleaseBuilds": false, "enableShrinkResourcesInReleaseBuilds": false } }],
+      ["expo-location", { "locationWhenInUsePermission": "Sweet Brew uses your location to show your distance to the store and check if you're in the pickup area." }]
+    ]
   }
 }
